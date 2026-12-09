@@ -7,7 +7,7 @@ val logback_version: String by project
 plugins {
     kotlin("jvm") version "2.4.21"
     application
-    kotlin("plugin.serialization") version "2.4.21"
+    kotlin("plugin.serialization") version "2.5.0"
     id("com.diffplug.spotless") version "8.10.4"
 }
 
