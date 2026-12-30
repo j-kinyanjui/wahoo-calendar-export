@@ -25,7 +25,7 @@ dependencies {
 
     // TOML config parsing
     implementation("com.akuleshov7:ktoml-core:0.7.1")
-    implementation("com.akuleshov7:ktoml-file:0.7.1")
+    implementation("com.akuleshov7:ktoml-file:0.8.0")
 
     // Ktor client (retained for GraphQL API calls)
     implementation("io.ktor:ktor-client-core:$ktor_version")
