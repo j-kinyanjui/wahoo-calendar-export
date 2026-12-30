@@ -24,7 +24,7 @@ dependencies {
     implementation("com.github.ajalt.clikt:clikt:5.1.0")
 
     // TOML config parsing
-    implementation("com.akuleshov7:ktoml-core:0.7.1")
+    implementation("com.akuleshov7:ktoml-core:0.8.0")
     implementation("com.akuleshov7:ktoml-file:0.7.1")
 
     // Ktor client (retained for GraphQL API calls)
